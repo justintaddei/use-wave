@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> use-wave has moved to [@material-ripple/react](https://github.com/justintaddei/material-ripple)!
+
 <p align="center">
 <img src="https://raw.githubusercontent.com/justintaddei/use-wave/assets/logo-small.png">
 </p>
